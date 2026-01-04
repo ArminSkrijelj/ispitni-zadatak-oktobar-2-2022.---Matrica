@@ -1,0 +1,26 @@
+﻿<Window x:Class="Narandza___matrica.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Narandza___matrica"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <DockPanel>
+
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Rows:" VerticalAlignment="Center"/>
+            <TextBox x:Name="tbRows" Width="60" Margin="5,0" />
+
+            <TextBlock Text="Cols:" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            <TextBox x:Name="tbCols" Width="60" Margin="5,0" />
+
+            <Button Content="Napravi" Margin="10,0,0,0" Click="BtnNapravi_Click"/>
+            <Button Content="SNIMI" Margin="10,0,0,0" Click="Button_Click"/>
+            <Button Content="Pokvari" Margin="10,0,0,0" Click="Button_Click_1"/>
+        </StackPanel>
+
+        <Grid x:Name="podloga" Margin="10"/>
+    </DockPanel>
+</Window>
